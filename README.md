@@ -1,22 +1,19 @@
-# Hi, I'm Debora 👋
+# 👋 Hi, I'm Deb
 
-### Computer Science Student | Foundational Programmer & Problem-Solver
+💻 Full Stack Developer passionate about building modern web applications.
 
-I am a Computer Science student at Università Telematica Pegaso with a strong passion in IT, actively pivoting from Web Development (AEM/WordPress) to core programming roles. 
-I am currently focused on building a robust technical foundation in programming and system logic, leveraging a background in enterprise IT. 
+Currently working with Python, FastAPI, PostgreSQL, React, Vite, and Tailwind CSS to create scalable and user-friendly solutions.
+
 ---
 
-## 🎯 My Current Focus & Goals
+## 🚀 About Me
 
-My current studies are centered on acquiring versatile skills that support a technical career path in IT.
-My goal is to secure a **Full Remote Internship or Junior Trainee** opportunity to transition into a dedicated developer role.
-
-| Focus Area | Goal |
-| :--- | :--- |
-| **Foundational Logic** | Mastering Algorithms and Object-Oriented Programming (Python and Java concepts) to ensure code efficiency and structure. |
-| **Automation & Data** | Utilizing Python and SQL/PostgreSQL for scripting, data handling, and building tools that enhance workflow. |
-| **Technical Rigor** | Applying attention to detail (precision) to testing, debugging, and understanding CI/CD practices. |
-| **Professional Experience** | Seeking **Full Remote Internship or Trainee** roles to apply my academic knowledge and define my specialization. |
+- 🔭 Building full-stack web applications
+- 🐍 Developing REST APIs with FastAPI
+- ⚛️ Creating modern user interfaces with React
+- 🗄️ Designing and managing PostgreSQL databases
+- 🔐 Implementing secure authentication systems
+- 🌱 Continuously learning and improving my skills
 
 ---
 
@@ -25,19 +22,25 @@ My goal is to secure a **Full Remote Internship or Junior Trainee** opportunity 
 ### Languages
 - Python
 - JavaScript
+- HTML5
+- CSS3
 
 ### Backend
 - FastAPI
 - SQLAlchemy
 - PostgreSQL
-- Psycopg
-- JWT
-- Argon2
+- Psycopg 3
+- JWT (PyJWT)
+- Argon2 (pwdlib)
 
 ### Frontend
 - React
 - Vite
 - Tailwind CSS
+
+### Testing
+- Pytest
+- HTTPX
 
 ### Tools
 - Git
@@ -45,15 +48,37 @@ My goal is to secure a **Full Remote Internship or Junior Trainee** opportunity 
 - VS Code
 - Docker
 
+---
+
+## 📂 Featured Projects
+
+### 🔐 Authentication System
+Full-stack authentication platform featuring:
+- FastAPI REST API
+- PostgreSQL database
+- JWT authentication
+- Argon2 password hashing
+- React frontend
+- Tailwind CSS UI
+
+### 🚀 More Projects Coming Soon
+I'm continuously building and improving projects to expand my portfolio.
 
 ---
 
-## 🔗 Let's Connect
+## 📊 GitHub Stats
 
-* **LinkedIn:** [linkedin.com/in/deboramarenco](https://www.linkedin.com/in/deboramarenco)
-* *Email:** developdeb@gmail.com
-* *Location:** Italy 🇮🇹
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Devdeb23&show_icons=true&theme=tokyonight)
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Devdeb23&label=Profile%20Views&color=0e75b6&style=flat" alt="Devdeb23 views" />
-</p>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Devdeb23&layout=compact&theme=tokyonight)
+
+---
+
+## 📫 Connect With Me
+
+- LinkedIn: www.linkedin.com/in/deborah-trombetta-full-stack-developer
+- GitHub: https://github.com/Devdeb23
+
+---
+
+⭐ Thanks for visiting my profile!
