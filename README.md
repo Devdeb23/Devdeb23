@@ -1,42 +1,80 @@
-# 👋 Hi, I'm Deb
+<div align="center">
 
-I'm an aspiring Full Stack Developer currently learning and building projects with modern web technologies.
+# Debora Marenco
 
-## 🚀 Currently Learning
+### FullStack-Focused Developer
 
-### Frontend
-- HTML
-- CSS
-- JavaScript
-- React
-- Vite
-- Tailwind CSS
+Building modern web applications with Python, Java, FastAPI and PostgreSQL while exploring the frontend world through React and Angular
+
+<br>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,fastapi,postgresql,react,tailwind,vite,git,vscode,java,angular,postman" />
+</p>
+
+</div>
+
+---
+
+## About Me
+
+I'm currently learning software development through hands-on projects and continuous study.
+
+My main interest is backend development, particularly API design, authentication systems, databases and software architecture.
+
+While backend is where I feel most at home, I'm also expanding my frontend skills to better understand and build complete applications.
+
+---
+
+### Languages
+
+Python • JavaScript • HTML • CSS
 
 ### Backend
-- Python
-- FastAPI
-- SQLAlchemy
-- PostgreSQL
-- Psycopg
 
-### Authentication & Security
-- JWT
-- Argon2
+FastAPI • SQLAlchemy • PostgreSQL • Psycopg
+
+### Frontend
+
+React • Vite • Tailwind CSS
+
+### Authentication
+
+JWT • Argon2
 
 ### Testing
-- Pytest
-- HTTPX
+
+Pytest • HTTPX
 
 ### Tools
-- Git
-- GitHub
-- VS Code
 
-## 📚 About My Journey
+Git • GitHub • VS Code
 
-I'm currently focused on improving my skills in full-stack web development by building practical projects and learning best practices for modern applications.
 
-## 📫 Connect With Me
+## What I'm Learning
 
-- LinkedIn: www.linkedin.com/in/deborah-trombetta-full-stack-developer
-- GitHub: https://github.com/Devdeb23
+- REST API development
+- Authentication & Authorization
+- Database Design
+- Software Architecture
+- Testing & Code Quality
+
+
+---
+
+## Philosophy
+
+> Learn by building.
+>
+> Every project is an opportunity to improve problem-solving skills,
+> explore new concepts and become a better developer than yesterday.
+
+---
+
+## Connect
+
+**LinkedIn**  
+www.linkedin.com/in/deborah-trombetta-full-stack-developer
+
+**GitHub**  
+github.com/Devdeb23
