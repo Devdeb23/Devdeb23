@@ -13,21 +13,37 @@ My goal is to secure a **Full Remote Internship or Junior Trainee** opportunity 
 
 | Focus Area | Goal |
 | :--- | :--- |
-| **Foundational Logic** | Mastering Algorithms and Object-Oriented Programming (C++ and Java concepts) to ensure code efficiency and structure. |
-| **Automation & Data** | Utilizing Python and SQL for scripting, data handling, and building tools that enhance workflow. |
+| **Foundational Logic** | Mastering Algorithms and Object-Oriented Programming (Python and Java concepts) to ensure code efficiency and structure. |
+| **Automation & Data** | Utilizing Python and SQL/PostgreSQL for scripting, data handling, and building tools that enhance workflow. |
 | **Technical Rigor** | Applying attention to detail (precision) to testing, debugging, and understanding CI/CD practices. |
 | **Professional Experience** | Seeking **Full Remote Internship or Trainee** roles to apply my academic knowledge and define my specialization. |
 
 ---
 
-## 🛠️ My Tech Stack
+## 🛠️ Tech Stack
 
-| Type | Technologies |
-| :--- | :--- |
-| **Languages** | Python (in depth study), C++ (in study), SQL (in study), JavaScript (neophyte)  |
-| **Tools & Versioning** | Git (basic), Linux, Visual Studio Code (basic) , IntelliJ IDEA  |
-| **Database** | MySQL (basic), Dbeaver  |
-| **Professional Background** | WordPress, Adobe Experience Manager (AEM)  |
+### Languages
+- Python
+- JavaScript
+
+### Backend
+- FastAPI
+- SQLAlchemy
+- PostgreSQL
+- Psycopg
+- JWT
+- Argon2
+
+### Frontend
+- React
+- Vite
+- Tailwind CSS
+
+### Tools
+- Git
+- GitHub
+- VS Code
+- Docker
 
 
 ---
