@@ -56,6 +56,7 @@ Al momento sto lavorando e sperimentando su diversi progetti e repository sul mi
 ### 📫 Contattami
 
 * 💼 **LinkedIn:** https://www.linkedin.com/in/deboramarenco/
+* ▪️ **X:** https://x.com/Devdeb23
 
 <div align="center">
   <sub>Creato con 💙 e tanta curiosità da <b>Devdeb23</b></sub>
