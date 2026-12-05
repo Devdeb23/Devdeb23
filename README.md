@@ -57,7 +57,7 @@ Al momento sto lavorando e sperimentando su diversi progetti e repository sul mi
 
 Hai un'opportunità full remote, uno stage o un progetto interessante? Sarò felice di confrontarmi!
 
-* 💼 **LinkedIn:** [[Inserisci qui il tuo link LinkedIn]](https://www.linkedin.com/in/deboramarenco/)
+* 💼 **LinkedIn:** https://www.linkedin.com/in/deboramarenco/
 
 <div align="center">
   <sub>Creato con 💙 e tanta curiosità da <b>Devdeb23</b></sub>
